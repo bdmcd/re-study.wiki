@@ -13,11 +13,13 @@ Each time, the flashcard is reinforced further, and after a few times and minima
 * Verification: a user can respond whether or not they got the card right
 * Archive/delete: a user can archive or delete the card to never be notified again
 
+
 **Set Requirements:**
 * View flash cards in a particular set
 * Add a card to a set
 * Add a name to a set
 * View next reminder date
+
 
 **Card Requirements:**
 * Set a card’s question and answer
@@ -26,9 +28,12 @@ Each time, the flashcard is reinforced further, and after a few times and minima
 * Place card into a set of cards
 * Update the set the card is in 
 
+
 **Scheduling Algorithm:**
 * Research best time intervals for studying
 * Create an algorithm that schedules the flashcards and notifies the user accordingly
+
+
 
 
 ## Last Demo:
