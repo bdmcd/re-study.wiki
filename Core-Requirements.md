@@ -1,3 +1,5 @@
+https://docs.google.com/document/d/1oWqRRXDc720cQjF7iwQyOZlTpF-LER2PdvWCxDr-oEk/edit?usp=sharing
+
 # Core Requirements:
 
 Project Description:
